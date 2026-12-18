@@ -117,6 +117,15 @@ Total files found: 3
 - A graphical user interface.
 - Improved reporting when no duplicates are detected.
 
+## License
+MIT License - Free to use and modify
+
+## Contributing
+Issues and pull requests are welcome!
+
+## Contact
+[Dewli Jayalath] - jayalathdewli966@gmail.com]
+
 ---
 
 Built as a Python automation portfolio project demonstrating file handling, efficient duplicate detection, hashing and error handling.
